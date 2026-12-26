@@ -1,0 +1,26 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "GPL-3.0-or-later"
+
+[[mods]]
+modId = "immersive_worldborder"
+version = "${version}"
+displayName = "Immersive Worldborder"
+authors = "Immersive Studio Team"
+description = '''
+A more immersive world border.
+'''
+
+[[dependencies.immersive_worldborder]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.immersive_worldborder]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1]"
+ordering = "NONE"
+side = "BOTH"
