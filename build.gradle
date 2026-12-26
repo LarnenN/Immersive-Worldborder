@@ -8,6 +8,10 @@ group = maven_group
 
 loom {
     silentMojangMappingsLicense()
+
+    forge {
+        mixinConfig "immersive_worldborder.mixins.json"
+    }
 }
 
 repositories {
@@ -24,6 +28,9 @@ dependencies {
         it.parchment("org.parchmentmc.data:parchment-${parchment_version}@zip")
     }
     forge "net.minecraftforge:forge:${forge_version}"
+
+    // only to compile against: Immersive Nature is optional in the game
+    modCompileOnly files("compile_libs/immersive_nature-${immersive_nature_version}-forge.jar")
 }
 
 processResources {

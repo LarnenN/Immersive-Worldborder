@@ -1,0 +1,29 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.immersive_worldborder.mixin",
+  "plugin": "com.immersive_worldborder.MixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "immersive_worldborder-refmap.json",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "BlockStateMixin",
+    "FluidStateMixin",
+    "ServerLevelMixin",
+    "nature.BlockGrowthHandlerMixin",
+    "nature.ConnectedFluidMixin",
+    "nature.DesirePathsMixin",
+    "nature.FFFluidUtilsMixin",
+    "nature.FFSearchMixin",
+    "nature.FluidStateNatureMixin",
+    "nature.LevelChunkNatureMixin",
+    "nature.LevelNatureMixin",
+    "nature.ModEventsMixin",
+    "nature.ServerLevelNatureMixin",
+    "nature.SnowMemoryMixin",
+    "nature.SnowRulesMixin",
+    "nature.TickingChunkMixin"
+  ]
+}

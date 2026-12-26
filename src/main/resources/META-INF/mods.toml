@@ -1,14 +1,16 @@
 modLoader = "javafml"
 loaderVersion = "[47,)"
 license = "GPL-3.0-or-later"
+issueTrackerURL = "https://github.com/LarnenN/Immersive-Worldborder/issues"
 
 [[mods]]
 modId = "immersive_worldborder"
 version = "${version}"
 displayName = "Immersive Worldborder"
 authors = "Immersive Studio Team"
+displayURL = "https://github.com/LarnenN/Immersive-Worldborder"
 description = '''
-A more immersive world border.
+A better and lighter world border. With Immersive Nature nature stands still beyond it: nothing grows, flows or snows there.
 '''
 
 [[dependencies.immersive_worldborder]]
@@ -23,4 +25,12 @@ modId = "minecraft"
 mandatory = true
 versionRange = "[1.20.1]"
 ordering = "NONE"
+side = "BOTH"
+
+# optional: nature stops at the border when it is installed
+[[dependencies.immersive_worldborder]]
+modId = "immersive_nature"
+mandatory = false
+versionRange = "[1.20.1-2.5.0,)"
+ordering = "AFTER"
 side = "BOTH"

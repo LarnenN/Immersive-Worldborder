@@ -4,3 +4,6 @@ run/
 .idea/
 *.iml
 .vscode/
+
+# the jar of Immersive Nature to compile against: its version may not be released yet
+compile_libs/*.jar
